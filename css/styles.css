@@ -218,12 +218,6 @@ p { margin: 0 0 0.75rem; }
 .pub-authors, .pub-venue { font-size: 0.93rem; color: var(--muted); }
 .pub-authors b { color: var(--text); font-weight: 600; }
 
-/* Projects */
-.projects { display: grid; gap: 1.1rem; }
-.projects h4 { font-family: var(--sans); font-size: 0.98rem; }
-.projects h4 .muted { font-size: 0.9rem; }
-.projects p { margin: 0.2rem 0 0; font-size: 0.95rem; }
-
 /* Experience / education entries */
 .entry {
     display: grid;
