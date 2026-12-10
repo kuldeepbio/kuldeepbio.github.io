@@ -4,16 +4,11 @@ document.documentElement.classList.add("js");
 document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("year").textContent = new Date().getFullYear();
 
-    // Light / dark toggle. Follows the system until the visitor picks one.
+    // Light / dark toggle. Light by default; a chosen theme is remembered.
     const root = document.documentElement;
-    const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
-    const isDark = () => {
-        const t = root.getAttribute("data-theme");
-        return t ? t === "dark" : systemDark.matches;
-    };
+    const isDark = () => root.getAttribute("data-theme") === "dark";
     const syncIcon = () => root.classList.toggle("is-dark", isDark());
     syncIcon();
-    systemDark.addEventListener("change", syncIcon);
     document.querySelector(".theme-toggle").addEventListener("click", () => {
         const next = isDark() ? "light" : "dark";
         root.setAttribute("data-theme", next);

@@ -12,8 +12,7 @@
     --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
-/* Dark palette: used when chosen with the toggle,
-   or when the system is dark and no choice has been saved. */
+/* Dark palette: only when the visitor picks it with the toggle. Light is the default. */
 :root[data-theme="dark"] {
     --bg: #1c1d1f;
     --text: #e2dfd8;
@@ -21,16 +20,6 @@
     --rule: #34353a;
     --accent: #8fb8b3;
     --accent-soft: #263230;
-}
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-        --bg: #1c1d1f;
-        --text: #e2dfd8;
-        --muted: #9a968e;
-        --rule: #34353a;
-        --accent: #8fb8b3;
-        --accent-soft: #263230;
-    }
 }
 
 body { transition: background-color 0.3s ease, color 0.3s ease; }
