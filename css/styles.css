@@ -194,6 +194,17 @@ p { margin: 0 0 0.75rem; }
 
 .muted { color: var(--muted); font-weight: 400; }
 
+/* Justified body paragraphs (not titles, names or short one-liners).
+   Hyphenation keeps word spacing even, especially on narrow screens. */
+.intro p:not(.role):not(.links),
+.interests dd,
+.entry p:not(.where),
+.list li {
+    text-align: justify;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+}
+
 /* Research interests */
 .interests { margin: 0; display: grid; gap: 1rem; }
 .interests div {
