@@ -1,55 +1,55 @@
-/*!
-* Start Bootstrap - Resume v7.0.6 (https://startbootstrap.com/theme/resume)
-* Copyright 2013-2023 Start Bootstrap
-* Licensed under MIT (https://github.com/StartBootstrap/startbootstrap-resume/blob/master/LICENSE)
-*/
-//
-// Scripts
-// 
+// Small enhancements: fade-in on scroll, active nav link, header border.
+document.documentElement.classList.add("js");
 
-window.addEventListener('DOMContentLoaded', event => {
+document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-    // Activate Bootstrap scrollspy on the main nav element
-    const sideNav = document.body.querySelector('#sideNav');
-    if (sideNav) {
-        new bootstrap.ScrollSpy(document.body, {
-            target: '#sideNav',
-            rootMargin: '0px 0px -40%',
-        });
+    // Light / dark toggle. Follows the system until the visitor picks one.
+    const root = document.documentElement;
+    const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
+    const isDark = () => {
+        const t = root.getAttribute("data-theme");
+        return t ? t === "dark" : systemDark.matches;
     };
+    const syncIcon = () => root.classList.toggle("is-dark", isDark());
+    syncIcon();
+    systemDark.addEventListener("change", syncIcon);
+    document.querySelector(".theme-toggle").addEventListener("click", () => {
+        const next = isDark() ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        syncIcon();
+    });
 
-    // Collapse responsive navbar when toggler is visible
-    const navbarToggler = document.body.querySelector('.navbar-toggler');
-    const responsiveNavItems = [].slice.call(
-        document.querySelectorAll('#navbarResponsive .nav-link')
-    );
-    responsiveNavItems.map(function (responsiveNavItem) {
-        responsiveNavItem.addEventListener('click', () => {
-            if (window.getComputedStyle(navbarToggler).display !== 'none') {
-                navbarToggler.click();
-            }
+    // Fade sections in as they enter the viewport
+    const reveals = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach((e) => {
+                if (e.isIntersecting) {
+                    e.target.classList.add("visible");
+                    io.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.08 });
+        reveals.forEach((el) => io.observe(el));
+    } else {
+        reveals.forEach((el) => el.classList.add("visible"));
+    }
+
+    // Highlight the nav link for the section in view
+    const links = [...document.querySelectorAll('.nav a[href^="#"]')];
+    const sections = links.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    const header = document.querySelector(".site-header");
+
+    const onScroll = () => {
+        header.classList.toggle("scrolled", window.scrollY > 8);
+        let current = null;
+        sections.forEach((s) => {
+            if (s.getBoundingClientRect().top < window.innerHeight * 0.35) current = s.id;
         });
-    });
-
-});
-document.addEventListener('DOMContentLoaded', function() {
-    var skills = document.querySelectorAll('.skills-list li');
-    var delay = 100;
-
-    skills.forEach(function(skill) {
-        setTimeout(function() {
-            skill.classList.add('visible');
-        }, delay);
-        delay += 300; // Increase the delay for each skill
-    });
-});
-document.addEventListener('DOMContentLoaded', function() {
-    var readMoreBtn = document.querySelector('.read-more');
-    var fullDescription = document.querySelector('.full-description');
-
-    readMoreBtn.addEventListener('click', function(event) {
-        event.preventDefault();
-        fullDescription.classList.remove('hidden');
-        readMoreBtn.style.display = 'none';
-    });
+        links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + current));
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
 });

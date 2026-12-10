@@ -1,291 +1,234 @@
 <!DOCTYPE html>
 <html lang="en">
-    <!-- <style>
-        body {
-            background-image: url("assets/bg/bgdna3.png");
-            background-repeat: repeat-y;
-            background-size: auto;
-            /* background-color: rgb(11, 231, 11); */
-           
-        }
-    </style> -->
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Kuldeep Pathak</title>
-        <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-            <a class="navbar-brand js-scroll-trigger" href="#page-top">
-                <span class="d-block d-lg-none">Kuldeep Pathak</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/kuldeep.jpg" alt="..." /></span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Awards</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#blog">Blog</a></li>
-                </ul>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kuldeep Pathak | Genomic AI Researcher</title>
+    <meta name="description" content="Kuldeep Pathak, Ph.D. researcher at IIT Indore working on DNA language models, genomic prediction, and machine learning for genome-wide association studies." />
+    <meta name="author" content="Kuldeep Pathak" />
+    <link rel="canonical" href="https://kuldeepbio.github.io/" />
+    <meta property="og:title" content="Kuldeep Pathak | Genomic AI Researcher" />
+    <meta property="og:description" content="Deep learning for genomics: DNA language models, genomic prediction, and ML-based GWAS." />
+    <meta property="og:url" content="https://kuldeepbio.github.io/" />
+    <meta property="og:image" content="https://kuldeepbio.github.io/assets/img/kuldeep.jpg" />
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+    <link href="css/styles.css" rel="stylesheet" />
+    <script>
+        // Apply a saved light/dark choice before the page draws, to avoid a flash.
+        try {
+            var t = localStorage.getItem("theme");
+            if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {}
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="#top">Kuldeep Pathak</a>
+            <div class="header-right">
+                <nav class="nav" aria-label="Sections">
+                    <a href="#research">Research</a>
+                    <a href="#publications">Publications</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#education">Education</a>
+                    <a href="#awards">Awards</a>
+                    <a href="#teaching">Teaching</a>
+                    <a href="CV_Kuldeep.pdf" target="_blank" rel="noopener">CV</a>
+                </nav>
+                <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode" title="Switch light / dark">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                </button>
             </div>
-        </nav>
-        <!-- Page Content-->
-     
-            
-          
-        <div class="container-back p-0" >
-            
-            <img src="assets/img/dna3.gif" alt="DNA" style="float:right;width:200px;height:200px;">
-            <!-- <img src="assets/img/dna2.gif" alt="DNA" style="float:right;width:200px;height:200px;">
-            <img src="assets/img/dna2.gif" alt="DNA" style="float:right;width:200px;height:200px;"> -->
-            <!-- About-->
-            <section class="resume-section" id="about">
-                <div class="resume-section-content">
-                    <h1 class="mb-0">
-                        Kuldeep
-                        <span class="text-primary">Pathak</span>
-                    </h1>
-                    <div class="subheading mb-5">
-                        MODSS Lab ·
-                        <a href="mailto:imkuldeep2012@gmail.com">imkuldeep2012@gmail.com</a>
-                    </div>
-                   <p class="lead mb-3" align="justify">Hello there! I'm Kuldeep, a passionate Ph.D. student at <a href="https://www.iiti.ac.in"  target="_blank">IIT Indore</a>, diving deep into the thrilling world of genomics. My journey revolves around the fascinating language of DNA, proteins, genes, and genomes, fueled by the fusion of microbiology and cutting-edge machine learning and deep learning techniques.</p>
-                    
-<p class="lead mb-3" align="justify">I am a firm believer in the power of technology to revolutionize biotechnology and healthcare. I am committed to leveraging AI to accelerate advancements in bioinformatics. My research focuses on developing innovative algorithms to decode the mysteries of plant genomics, unraveling the complexities of genetic variation, and understanding how it shapes the lives of plants.</p>
-<p class="lead mb-3" align="justify">
-As I embark on this exhilarating journey of discovery, I am guided by the words of <a href="https://en.wikipedia.org/wiki/Francis_Collins" target="_blank">Francis Collins</a> , who famously said,  <b>"DNA is like a computer program but far, far more advanced than any software ever created."</b> With each analysis of the code I develop, I am driven by an insatiable curiosity to gain deeper insights into the elegance and complexity of nature's masterpiece.</p>
-
-
-
-                    <div class="social-icons">
-                        <a class="social-icon" href="https://www.linkedin.com/in/userkuldeep/"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="social-icon" href="https://www.github.com/kdiiti"><i class="fab fa-github"></i></a>
-                        
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Experience-->
-            <section class="resume-section" id="experience">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Experience</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">System Engineer</h3>
-                            <div class="subheading mb-3">Tata Consultancy Services Ltd.</div>
-                            <p align="justify">
-                                At TCS, I immersed myself in the dynamic realms of travel, transport, and hospitality, where I honed my skills as a System Engineer. Working in an Agile environment, I prioritized timely delivery of deliverables and products, collaborating closely with the Scrum Master to ensure efficient project management. Through this experience, I gained valuable insights into different phases of product development, from requirements gathering to development and deployment in production environments. My role also involved ensuring the quality of products in production environments, employing rigorous testing methodologies to maintain high standards of performance and reliability.
-                            </p>
-                            <p align="justify">
-                                <div class="subheading mb-3">Posten Norge - Quality Assurance Engineer</div>
-                                <p align="justify"> 
-                                In my role at Posten Norge, a Norway-based postal service company, I served as a <strong>Quality Assurance Engineer</strong> . While working here, I utilized tools such as <strong>Postman and Datadog</strong>, along with a strong understanding of business requirements, to ensure the seamless operation and reliability of critical systems. My work within <strong> Azure DevOps</strong>  enabled me to collaborate effectively with cross-functional teams, driving continuous improvement and delivering exceptional results. Moreover, I continued to thrive in an <strong>Agile environment</strong>, working closely with cross-functional teams to prioritize timely delivery and maintain product quality throughout the development lifecycle. Collaborating with the Scrum Master, I gained valuable skills in effectively managing projects from inception to deployment. My focus on ensuring the quality of products in production environments remained unwavering, as I implemented robust testing strategies to uphold the integrity and reliability of critical systems.
-                                </p>
-                            </p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">July 2021 - July 2023</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Internship</h3>
-                        <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                                <div class="flex-grow-1">
-                                   
-                                    <div class="subheading mb-3">Inernshala Online</div>
-                                    <p align="justify">In this online internship I have learned about Android Development. Build understanding over Gradle, Kotlin which is most suitable for Android App Development, <strong>Firebase, XML, and Adobe XD </strong>for better User Experience. Using these skills I have build some Android Applications starting from a basic BookHub to a full fledge Foord Ordering App(Foodpur). The project details are available on the project page with more details.</p>
-                                    
-                                </div>
-                                <div class="flex-shrink-0"><span class="text-primary">June 2020 - July 2020</span></div>
-                            </div>
-                            
-                        </div>
-                        
-                       
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                        <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                                <div class="flex-grow-1">
-                                   
-                                    <div class="subheading mb-3">CETPA Lucknow</div>
-                                    <p>Capitalize on low hanging fruit to identify a ballpark value added activity to beta test. Override the digital divide with additional clickthroughs from DevOps. Nanotechnology immersion along the information highway will close the loop on focusing solely on the bottom line.</p>
-                                    
-                                </div>
-                                <div class="flex-shrink-0"><span class="text-primary">June 2019 - July 2019</span></div>
-                            </div>
-                            
-                        </div>
-                       
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Education-->
-            <section class="resume-section" id="education">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Education</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Indian Institute of Technology Indore</h3>
-                            <div class="subheading mb-1">Indore, Madhya Pradesh, India</div>
-                            <div class="subheading mb-3">Ph.D.(Pursuing)</div>
-                            <div>Computer Science and Engineering, <b>Area of Research- Deep Learning/Bio Informatics </b></div>
-                            
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">August 2023 - Present</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Acharya Narendra Deva
-University of Agriculture & Technology </h3>
-                            <div class="subheading mb-1">Ayodhya, Uttar Pradesh, India</div>
-                            <div class="subheading mb-3">B.Tech.</div>
-                            <p>Computer Science and Engineering</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">July 2017 - July 2021</span></div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Skills-->
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Skills</h2>
-                
-                    <div class="subheading mb-3">Programming Languages & Tools</div>
-                        <ul class="skills-list">
-                            <li><i class="fa-solid fa-cloud"></i><span>Azure Cloud</span></li>
-                            <li><i class="fa-solid fa-c"></i><span>/C++</span></li>
-                            <li><i class="fab fa-java"></i><span>Java</span></li>
-                            <li><i class="fab fa-python"></i><span>Python</span></li>
-                            <li><i class="fab fa-html5"></i><span>HTML5</span></li>
-                            <li><i class="fab fa-css3-alt"></i><span>CSS3</span></li>
-                            <li><i class="fab fa-wordpress"></i><span>WordPress</span></li>
-                            <li><i class="fa-solid fa-dna"></i><span>BioInformatics</span></li>
-                            <li>
-                                <img src="assets/icons/postman.png" alt="Postman" width="20" height="20">
-                                <span>Postman</span>
-                            </li>
-                        </ul>
-
-
-                    <div class="subheading mb-3">Workflow</div>
-                    <ul class="fa-ul mb-0">
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Mobile-First, Responsive Design
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Cross Browser Testing & Debugging
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Cross Functional Teams
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Agile Development & Scrum
-                        </li>
-                    </ul>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Interests-->
-            <section class="resume-section" id="interests">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Interests</h2>
-                    <ul>
-                        <li>Exploring the outdoors and embracing nature, finding inspiration in its beauty and tranquility.</li>
-    <li>Watching suspenseful movies and web series that captivate my imagination and keep me engaged.</li>
-    <li>Experimenting with culinary techniques and flavors, enjoying the art of cooking and creating unique dishes.</li>
-    <li>Staying updated on the latest trends and innovations in front-end web development.</li>
-    <li>Capturing life’s moments through photography, preserving memories with creativity and precision.</li>
-    <li>Finding peace in quiet introspection and mindfulness, nurturing a balanced and thoughtful perspective.</li>
-    
-                    </ul>
-                    <div class="interests-section">
-                        <p class="short-description">In my free time, I love reading a variety of things that interest me. Whether it's diving into gripping fiction or delving into the insights of non-fiction, I'm always seeking new perspectives and knowledge.</p>
-                        <div class="full-description hidden">
-                            <p>Some of my favorite reads span across genres, including:</p>
-                            <ul class="favorite-reads">
-                                <li>Bhagavad Gita</li>
-                                <li>Rich Dad Poor Dad by Robert T. Kiyosaki</li>
-                                <li>Keep Investing</li>
-                                <li>Hidden Potential</li>
-                            </ul>
-                            <p>I also find solace and inspiration in spiritual and personal development books, continuously striving to grow and evolve in all aspects of life.</p>
-                        </div>
-                        <a href="#" class="read-more">Read More</a>
-                    </div>
-                </div>
-            </section>
-            
-            <hr class="m-0" />
-            <!-- Awards-->
-            <section class="resume-section" id="awards">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Awards & Certifications</h2>
-                    <ul class="fa-ul mb-0">
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            Qualified GATE-23 Examination with 93.5 Percentile
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            Microsoft Certified: Azure Fundamentals (AZ-900)
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fa-solid fa-certificate text-warning"></i></span>
-                            Recevied Certificate of Excellence in Android App Development by Internshala
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fa-solid fa-medal text-warning"></i></span>
-                            Recevied Vice Chancellor's Gold Medal in B.Tech. from A.N.D. University of Agriculture and Technology
-                            </li>
-            
-                    </ul>
-                </div>
-            </section>
-            <section class="resume-section" id="blog">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Blog Post</h2>
-                    <!-- Brief Blog Post 1 -->
-        <div class="post-summary">
-            <h3><a href="blog.html#post1">Machine Learning Roadmap</a></h3>
-            <p>A Roadmap to start learning machine learning.</p>
         </div>
+    </header>
 
-        <!-- Brief Blog Post 2
-        <div class="post-summary">
-            <h3><a href="blog.html#post2">Post Title 2</a></h3>
-            <p>This is a short summary of the second blog post...</p>
-        </div> -->
-        
-        <!-- Link to all blog posts -->
-        <a href="blog.html" class="btn">View All Blog Posts</a>
-    </div>
+    <main class="wrap" id="top">
+        <!-- About -->
+        <section class="intro reveal">
+            <img class="portrait" src="assets/img/kuldeep.jpg" alt="Portrait of Kuldeep Pathak" width="160" height="160" />
+            <div>
+                <h1>Kuldeep Pathak</h1>
+                <p class="role">Ph.D. Scholar, Computer Science &amp; Engineering<br />Indian Institute of Technology Indore</p>
+                <p>
+                    I build deep learning models for genomic data. My work covers
+                    DNA language models for genome assembly, genotype-to-phenotype prediction,
+                    and machine learning for genome-wide association studies, with the goal of
+                    improving crops. I am advised by Prof. Kapil Ahuja and have been a visiting
+                    researcher at Leibniz University Hannover.
+                </p>
+                <p class="links">
+                    <a href="mailto:phd2301101009@iiti.ac.in">Email</a>
+                    <a href="CV_Kuldeep.pdf" target="_blank" rel="noopener">CV</a>
+                    <a href="https://github.com/kuldeepbio" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/userkuldeep/" target="_blank" rel="noopener">LinkedIn</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Research interests -->
+        <section id="research" class="reveal">
+            <h2>Research Interests</h2>
+            <dl class="interests">
+                <div>
+                    <dt>DNA Language Models</dt>
+                    <dd>Reverse-complement equivariant language models for DNA sequence representation learning and genome gap filling.</dd>
                 </div>
-            </section>
-        </div>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-    </body>
+                <div>
+                    <dt>Interpretable Genotype-to-Phenotype Learning</dt>
+                    <dd>Deep learning for trait prediction and ML-based GWAS, linking learned signals to candidate genes.</dd>
+                </div>
+                <div>
+                    <dt>Learning under Class Imbalance</dt>
+                    <dd>Topology-driven and optimal transport methods for clustering long-tailed data.</dd>
+                </div>
+            </dl>
+        </section>
+
+        <!-- Publications -->
+        <section id="publications" class="reveal">
+            <h2>Publications &amp; Manuscripts</h2>
+            <ol class="pubs">
+                <li>
+                    <span class="pub-title">ResGene-T: A Tensor-Based Residual Network Approach for Genomic Prediction</span>
+                    <span class="pub-authors"><b>Kuldeep Pathak</b>, Kapil Ahuja, Eric de Sturler</span>
+                    <span class="pub-venue">Preprint &middot; <a href="https://doi.org/10.48550/arXiv.2603.00744" target="_blank" rel="noopener">arXiv</a></span>
+                </li>
+                <li>
+                    <span class="pub-title">A New Similarity Function for Spectral Clustering with Application to Plant Phenotypic Data</span>
+                    <span class="pub-authors">Kapil Ahuja, Mithun Singh, <b>Kuldeep Pathak</b>, M. B. Ratnaparkhe</span>
+                    <span class="pub-venue">Preprint &middot; <a href="https://doi.org/10.48550/arXiv.2312.14920" target="_blank" rel="noopener">arXiv</a></span>
+                </li>
+                <li>
+                    <span class="pub-title">ExpertGP-T: A Tensor-Based Mixture-of-Experts Model for Genomic Prediction</span>
+                    <span class="pub-authors"><b>Kuldeep Pathak</b>, Kapil Ahuja, et al.</span>
+                    <span class="pub-venue">Under review, <i>Computers and Electronics in Agriculture</i></span>
+                </li>
+                <li>
+                    <span class="pub-title">GapTrim: Genome Gap Filling with Reverse-Complement Equivariant DNA Language Models</span>
+                    <span class="pub-authors"><b>Kuldeep Pathak</b>, Kapil Ahuja, et al.</span>
+                    <span class="pub-venue">To be submitted, <i>Briefings in Bioinformatics</i></span>
+                </li>
+            </ol>
+
+            <h3 class="sub">Ongoing Projects</h3>
+            <div class="projects">
+                <article>
+                    <h4>GapTrim <span class="muted">&middot; DNA language models for genome gap filling</span></h4>
+                    <p>A gap-filling system for genome assemblies built on reverse-complement equivariant DNA language models, so predictions agree across both strands by construction. Includes gap-length-aware decoding and right-flank scoring that reuse the trained model without retraining.</p>
+                </article>
+                <article>
+                    <h4>ExpertGP-T <span class="muted">&middot; Mixture-of-Experts for genomic prediction</span></h4>
+                    <p>A tensor-based Mixture-of-Experts network that predicts phenotypic traits from genome-wide SNP data, benchmarked against eight baselines on five crop genotype-phenotype datasets.</p>
+                </article>
+                <article>
+                    <h4>ML-Driven GWAS <span class="muted">&middot; AgriHub, IIT Indore</span></h4>
+                    <p>A graph neural network over genotypes, with kinship-based edges and SNPs as node features, to find variants linked to soybean plant height. Model-derived SNPs are compared with classical GWAS (BLINK) and mapped to candidate genes, with Central University of Haryana.</p>
+                </article>
+                <article>
+                    <h4>PersistVI <span class="muted">&middot; Topology-aware contrastive clustering</span></h4>
+                    <p>Contrastive clustering with persistence-based, budget-normalised margins that protect minority clusters in class-imbalanced image data, with supporting theory.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="reveal">
+            <h2>Experience</h2>
+            <div class="entry">
+                <div class="when">Dec 2024, Nov 2025</div>
+                <div>
+                    <h4>Visiting Research Scholar</h4>
+                    <p class="where">Leibniz University Hannover, Germany</p>
+                    <p>Research with Prof. Thomas Wick, Institute of Applied Mathematics, on spectral methods (eigenvalue problems, matrix factorization, graph Laplacian clustering) and curvature-aware optimization for stable deep learning training.</p>
+                </div>
+            </div>
+            <div class="entry">
+                <div class="when">Jul 2021 &ndash; Jul 2023</div>
+                <div>
+                    <h4>Systems Engineer</h4>
+                    <p class="where">Tata Consultancy Services, New Delhi</p>
+                    <p>Enterprise applications for Posten Norge across SIT, UAT and production: integration and API testing, defect debugging, and release workflows with Git and Azure DevOps.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="reveal">
+            <h2>Education</h2>
+            <div class="entry">
+                <div class="when">2023 &ndash; present</div>
+                <div>
+                    <h4>Ph.D., Computer Science and Engineering</h4>
+                    <p class="where">Indian Institute of Technology Indore &middot; CGPA 8.55/10</p>
+                </div>
+            </div>
+            <div class="entry">
+                <div class="when">2017 &ndash; 2021</div>
+                <div>
+                    <h4>B.Tech., Computer Science and Engineering</h4>
+                    <p class="where">Acharya Narendra Deva University of Agriculture and Technology, Ayodhya &middot; CGPA 8.69/10 &middot; University Gold Medal</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Awards & grants -->
+        <section id="awards" class="reveal">
+            <h2>Grants &amp; Awards</h2>
+            <ul class="list">
+                <li><span class="year">2026</span>AgriHub grant of USD 21,850 for &ldquo;Machine Learning-Driven Genome-Wide Association Studies for Improvement of Crops&rdquo; (PI: Prof. Kapil Ahuja); contributed to the proposal.</li>
+                <li><span class="year">2026</span>SIAM Student Travel Award to attend the SIAM Conference on the Life Sciences (LS26), Cleveland, USA.</li>
+                <li><span class="year">2024, 25</span>Full funding from the Ministry of Science and Culture of Lower Saxony for research visits to Leibniz University Hannover.</li>
+                <li><span class="year">2024</span>CUDA Shiksha program, IIT Goa and CDAC Pune, grade A<sup>+</sup>.</li>
+                <li><span class="year">2023, 25</span>GATE Computer Science (93.5 percentile) and GATE Data Science &amp; AI (91.4 percentile).</li>
+                <li><span class="year">2023</span>Five-year Ph.D. fellowship, Ministry of Education (MHRD), Government of India.</li>
+                <li><span class="year">2021</span>University Gold Medal, awarded by the Governor of Uttar Pradesh.</li>
+                <li><span class="year">2021</span>Microsoft Azure Fundamentals (AZ-900).</li>
+            </ul>
+        </section>
+
+        <!-- Teaching & mentoring -->
+        <section id="teaching" class="reveal">
+            <h2>Teaching &amp; Mentoring</h2>
+            <h3 class="sub">Teaching Assistant, IIT Indore</h3>
+            <ul class="list">
+                <li><span class="year">Aut 2025</span>Computer Networks (CS-313): lab sessions, grading, and viva evaluations.</li>
+                <li><span class="year">Spr 2025</span>Machine Learning (CS-403): lab sessions, grading, and tutorials.</li>
+                <li><span class="year">Aut 2024</span>Mathematics of AI/ML (CS-215): tutorials on linear algebra, probability and optimization.</li>
+            </ul>
+            <h3 class="sub">Students Mentored</h3>
+            <ul class="list">
+                <li><span class="year">2024&ndash;25</span>Aayush Dhanesh Agarwal, M.Tech. CSE, IIT Indore <span class="muted">&rarr; Samsung R&amp;D</span></li>
+                <li><span class="year">2025</span>Harsh Patidar, B.Tech. CSE, IIT Ropar <span class="muted">&rarr; CRIS</span></li>
+                <li><span class="year">2025</span>Aalekh Bukhariya, B.Tech. CSE, IIIT Nagpur <span class="muted">&rarr; M.S., George Washington University</span></li>
+            </ul>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="reveal">
+            <h2>Skills</h2>
+            <dl class="skills">
+                <dt>Deep Learning</dt><dd>PyTorch, TensorFlow, Transformers, Graph Neural Networks, Mixture-of-Experts, Contrastive Learning, CUDA</dd>
+                <dt>Languages</dt><dd>Python, C/C++, Java, Bash, MATLAB, R</dd>
+                <dt>Bioinformatics</dt><dd>BLAST, BWA, SAMtools, BEDtools, ABySS, TASSEL, GAPIT</dd>
+                <dt>Software</dt><dd>Git, Docker, Azure, Azure DevOps, MySQL, Agile/Scrum</dd>
+            </dl>
+        </section>
+
+        <!-- Writing -->
+        <section id="writing" class="reveal">
+            <h2>Writing</h2>
+            <p><a href="blog.html">Machine Learning Roadmap</a> <span class="muted">&mdash; a beginner&rsquo;s guide to the maths, tools and practice of machine learning.</span></p>
+        </section>
+    </main>
+
+    <footer class="wrap site-footer">
+        <p>&copy; <span id="year">2026</span> Kuldeep Pathak &middot; IIT Indore</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
 </html>
